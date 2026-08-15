@@ -1,3 +1,5 @@
+
+
 MinimaLT-experimental
 ========
 
@@ -8,7 +10,7 @@ For now, this module is very incomplete. The absolute basics are there, but righ
 
 ## Getting it to work
 
-The installation should be simple, an `npm install` call should suffice. Afterwards, , replace the extractbytes function in `node_modules/js-nacl/lib/nacl_factory.js` with
+The installation should be simple, an `npm install` call should suffice. Afterwards, replace the extractbytes function in `node_modules/js-nacl/lib/nacl_factory.js` with
 
     function extractBytes(address, length) {
         var result = new Buffer(nacl_raw.HEAPU8.subarray(address, address + length));
